@@ -1,0 +1,10 @@
+langchain_text-Splitters
+langchain-community
+langchain-voyageai
+langchain_chroma
+langchain-ollama
+langchain
+langchain-core
+
+python_dotenv
+tqdm
